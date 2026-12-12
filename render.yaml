@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: uc-discovery-engine
+    runtime: python
+    plan: free
+    rootDir: discovery-engine
+    buildCommand: cd frontend && npm install && npm run build && cd ../backend && pip install -r requirements.txt
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: PYTHON_VERSION
+        value: 3.12.8
