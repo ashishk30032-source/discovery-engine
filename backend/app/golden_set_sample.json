@@ -1,0 +1,222 @@
+[
+  {
+    "id": "gs_01",
+    "source": "play_store",
+    "rating": 5,
+    "text": "Used Urban Company for AC foam jet cleaning before summer. Guy came on time and did a neat job. Haven't needed to open the app since though, mostly our society electrician handles small fan and tap things.",
+    "human_category": "AC & Appliances",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "Switched to Local Alternative",
+    "human_metric_lever": "P_choose_uc (Choosing UC vs Local Alternatives)",
+    "human_notes": "5-star experience, yet defaults to society electrician for smaller needs."
+  },
+  {
+    "id": "gs_02",
+    "source": "reddit",
+    "rating": null,
+    "text": "[bangalore] Honestly I only think of Urban Company when my wife wants salon at home. For bathroom deep cleaning or pest control I just ask in our apartment WhatsApp group and someone shares a number.",
+    "human_category": "Salon & Grooming",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "Switched to Local Alternative",
+    "human_metric_lever": "P_recall (Category Recall & Mental Availability)",
+    "human_notes": "Classic single-category mental lock-in (Salon) + WhatsApp group habit."
+  },
+  {
+    "id": "gs_03",
+    "source": "play_store",
+    "rating": 1,
+    "text": "Worst experience! Professional cancelled 15 minutes before the slot and customer support is a bot. Refund took 4 days. Never using again.",
+    "human_category": "Multi-Category / General",
+    "human_is_failure_rant": true,
+    "human_repeat_behavior": "Churned Due to Service Failure",
+    "human_metric_lever": "Out of Scope (Pricing / Discounts / Pro Ops)",
+    "human_notes": "Pure ops/supply cancellation rant; should be filtered by bias layer."
+  },
+  {
+    "id": "gs_04",
+    "source": "app_store",
+    "rating": 4,
+    "text": "Booked sofa cleaning and it turned out great. I keep forgetting when we last got our kitchen chimney and RO serviced—wish the app reminded or tracked home stuff instead of sending random sale notifications.",
+    "human_category": "Home Cleaning",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "One-Time / Silent Churn Risk",
+    "human_metric_lever": "P_need (Need Recognition & Timing)",
+    "human_notes": "Positive service, explicit unmet need for home maintenance tracking."
+  },
+  {
+    "id": "gs_05",
+    "source": "reddit",
+    "rating": null,
+    "text": "[mumbai] Tried UC for move-in deep cleaning 4 months ago and it was super thorough. After moving in, my maid does daily cleaning so I didn't really think of booking anything else on UC until my washing machine acted up.",
+    "human_category": "Home Cleaning",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "One-Time / Silent Churn Risk",
+    "human_metric_lever": "P_recall (Category Recall & Mental Availability)",
+    "human_notes": "Silent churn between move-in and appliance breakdown."
+  },
+  {
+    "id": "gs_06",
+    "source": "play_store",
+    "rating": 3,
+    "text": "Service quality is good, no complaints about the carpenter. Just feels like too many steps and add-ons in the cart when I just need one hinge fixed, so I ended up calling the local hardware shop guy next time.",
+    "human_category": "Plumbing, Electrical & Carpentry",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "Switched to Local Alternative",
+    "human_metric_lever": "P_complete (Booking Clarity & Completion)",
+    "human_notes": "3-star non-failure; booking friction pushed customer to local shop."
+  },
+  {
+    "id": "gs_07",
+    "source": "play_store",
+    "rating": 5,
+    "text": "I book salon and haircut every month on UC. Super reliable and hygienic, never have to explain anything twice.",
+    "human_category": "Salon & Grooming",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "Repeat User",
+    "human_metric_lever": "P_need (Need Recognition & Timing)",
+    "human_notes": "Natural recurring cadence in Salon."
+  },
+  {
+    "id": "gs_08",
+    "source": "reddit",
+    "rating": null,
+    "text": "[delhi] For minor plumbing leaks or switchboard issues, asking the RWA guard takes 10 minutes and zero app browsing. UC is great when you don't know anyone in a new city.",
+    "human_category": "Plumbing, Electrical & Carpentry",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "Switched to Local Alternative",
+    "human_metric_lever": "P_choose_uc (Choosing UC vs Local Alternatives)",
+    "human_notes": "Shows how local RWA/watchman wins on speed for small jobs."
+  },
+  {
+    "id": "gs_09",
+    "source": "play_store",
+    "rating": 2,
+    "text": "Too expensive compared to local market rates and convenience fee keeps increasing. Give better coupons for repeat customers.",
+    "human_category": "Multi-Category / General",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "Switched to Local Alternative",
+    "human_metric_lever": "Out of Scope (Pricing / Discounts / Pro Ops)",
+    "human_notes": "Pricing/coupon complaint — out of scope for our constraints."
+  },
+  {
+    "id": "gs_10",
+    "source": "forum_youtube",
+    "rating": null,
+    "text": "Got pest control done via UC before Diwali. Worked well, cockroaches gone. Completely forgot we were supposed to do a follow-up kitchen gel treatment 45 days later because nobody tells you what's next.",
+    "human_category": "Pest Control",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "One-Time / Silent Churn Risk",
+    "human_metric_lever": "P_need (Need Recognition & Timing)",
+    "human_notes": "Post-service continuity gap."
+  },
+  {
+    "id": "gs_11",
+    "source": "app_store",
+    "rating": 5,
+    "text": "Awesome hair spa and manicure! Though I didn't even realize UC also does geyser repair until my friend told me last week.",
+    "human_category": "Salon & Grooming",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "One-Time / Silent Churn Risk",
+    "human_metric_lever": "P_recall (Category Recall & Mental Availability)",
+    "human_notes": "Cross-category unawareness."
+  },
+  {
+    "id": "gs_12",
+    "source": "play_store",
+    "rating": 1,
+    "text": "Technician broke my AC flap and denied it. Horrible customer care, still waiting for compensation.",
+    "human_category": "AC & Appliances",
+    "human_is_failure_rant": true,
+    "human_repeat_behavior": "Churned Due to Service Failure",
+    "human_metric_lever": "Out of Scope (Pricing / Discounts / Pro Ops)",
+    "human_notes": "Damage & support failure rant."
+  },
+  {
+    "id": "gs_13",
+    "source": "reddit",
+    "rating": null,
+    "text": "[pune] We booked UC bathroom cleaning when parents were visiting. Good job, paid and moved on. Usually my cook or maid handles regular stuff, we only use UC before festivals or guests.",
+    "human_category": "Home Cleaning",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "One-Time / Silent Churn Risk",
+    "human_metric_lever": "P_need (Need Recognition & Timing)",
+    "human_notes": "Event-driven / episodic usage pattern."
+  },
+  {
+    "id": "gs_14",
+    "source": "play_store",
+    "rating": 4,
+    "text": "The plumber fixed our sink nicely. Later when our bathroom tiles needed grouting I wasn't sure which exact UC package to pick—there were 6 confusing options—so I gave up and called a local mason.",
+    "human_category": "Plumbing, Electrical & Carpentry",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "Switched to Local Alternative",
+    "human_metric_lever": "P_complete (Booking Clarity & Completion)",
+    "human_notes": "Diagnosis/package-selection confusion caused drop-off."
+  },
+  {
+    "id": "gs_15",
+    "source": "earnings_transcript",
+    "rating": null,
+    "text": "Management commentary: Core repeat customers contribute ~84% of net transaction value; multi-category adoption remains a key driver as single-category users often treat the platform as episodic.",
+    "human_category": "Multi-Category / General",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "Repeat User",
+    "human_metric_lever": "P_recall (Category Recall & Mental Availability)",
+    "human_notes": "Macro baseline from public investor commentary."
+  },
+  {
+    "id": "gs_16",
+    "source": "reddit",
+    "rating": null,
+    "text": "[hyderabad] Honestly once the UC AC guy came, he gave me his personal number and said call directly next time. Felt easier than opening the app.",
+    "human_category": "AC & Appliances",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "Switched to Local Alternative",
+    "human_metric_lever": "P_choose_uc (Choosing UC vs Local Alternatives)",
+    "human_notes": "Disintermediation / personal number convenience."
+  },
+  {
+    "id": "gs_17",
+    "source": "app_store",
+    "rating": 4,
+    "text": "Booked men's haircut and beard trim twice in two months. Very convenient when working from home.",
+    "human_category": "Salon & Grooming",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "Repeat User",
+    "human_metric_lever": "P_need (Need Recognition & Timing)",
+    "human_notes": "Repeat user in grooming."
+  },
+  {
+    "id": "gs_18",
+    "source": "play_store",
+    "rating": 3,
+    "text": "Washing machine repair went smoothly. The technician verbally mentioned the inlet pipe is old and might leak soon, but there's no note of it in my app so I completely forgot until it flooded a month later.",
+    "human_category": "AC & Appliances",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "One-Time / Silent Churn Risk",
+    "human_metric_lever": "P_need (Need Recognition & Timing)",
+    "human_notes": "Lost post-visit diagnostic context."
+  },
+  {
+    "id": "gs_19",
+    "source": "reddit",
+    "rating": null,
+    "text": "[bangalore] My flatmates and I split chores, nobody tracks when the water purifier filter or chimney needs cleaning. We only react when something stops working and then panic-ask on society MyGate/WhatsApp.",
+    "human_category": "Multi-Category / General",
+    "human_is_failure_rant": false,
+    "human_repeat_behavior": "Switched to Local Alternative",
+    "human_metric_lever": "P_need (Need Recognition & Timing)",
+    "human_notes": "Reactive household mindset -> society panic."
+  },
+  {
+    "id": "gs_20",
+    "source": "play_store",
+    "rating": 1,
+    "text": "Pro demanded extra cash outside the app and refused to start work. Terrible experience.",
+    "human_category": "Multi-Category / General",
+    "human_is_failure_rant": true,
+    "human_repeat_behavior": "Churned Due to Service Failure",
+    "human_metric_lever": "Out of Scope (Pricing / Discounts / Pro Ops)",
+    "human_notes": "Pro misconduct rant."
+  }
+]
